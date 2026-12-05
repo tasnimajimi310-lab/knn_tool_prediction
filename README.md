@@ -11,7 +11,7 @@ This project applies the **k-nearest neighbors (KNN)** algorithm to the *Multi-T
 ## Dataset
 
 - 100,000 observations, 24 columns (dimensions, weight, power, torque, battery, manufacturer, material, etc.)
-- Source: [link to the dataset]
+- Source: [https://www.kaggle.com/competitions/multi-task-tool-prediction/data]
 
 ## Methodology
 
